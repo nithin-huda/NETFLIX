@@ -1,0 +1,20 @@
+{
+	"info": {
+		"name": "Netflix AI Watch Spaces",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "Register",
+					"request": {
+						"method": "POST",
+						"url": "http://localhost:5000/api/v1/auth/register"
+					}
+				}
+			]
+		}
+	]
+}

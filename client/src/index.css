@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-netflix-black: #141414;
+  --color-netflix-red: #E50914;
+  --color-netflix-dark-gray: #1F1F1F;
+}
+
+body {
+  @apply bg-netflix-black text-white antialiased;
+}

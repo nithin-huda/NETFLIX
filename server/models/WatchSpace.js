@@ -9,7 +9,8 @@ const watchSpaceSchema = new mongoose.Schema({
     maxParticipants: Number,
     aiVerbosity: String,
     votingEnabled: Boolean
-  }
+  },
+  triggeredTrivia: [Number] // Timestamps of triggered trivia
 }, { timestamps: true });
 
 module.exports = mongoose.model('WatchSpace', watchSpaceSchema);
