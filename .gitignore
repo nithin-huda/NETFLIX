@@ -1,1 +1,5 @@
-node_modules/\r\n.env\r\nbuild/\r\ndist/\r\n.DS_Store
+node_modules/
+.env
+build/
+dist/
+.DS_Store
