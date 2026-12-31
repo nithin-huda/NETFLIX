@@ -1,5 +1,7 @@
 node_modules/
 .env
+.env.develop*
+.env.production*
 .mongodb_data/
 build/
 dist/
